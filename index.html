@@ -1,1 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>48 Construction</title>
+  <meta name="description" content="48 Construction: building, renovations and repairs. Get a free quote.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@600;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --concrete: #DCDDD8;
+      --surface: #F3F3F0;
+      --ink: #1F2328;
+      --muted: #555B61;
+      --steel: #2F4A5C;
+      --amber: #E8A317;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        color-scheme: dark;
+        --concrete: #23272B;
+        --surface: #1A1D20;
+        --ink: #ECEDEA;
+        --muted: #A9AEB3;
+        --steel: #8FB3CC;
+        --amber: #F0B53A;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; }
+    body { font-family: "Barlow", sans-serif; background: var(--surface); color: var(--ink); line-height: 1.6; }
+    .wrap { max-width: 68rem; margin: 0 auto; padding: 0 1.5rem; }
+    .hazard { height: 10px; background: repeating-linear-gradient(135deg, var(--amber) 0 18px, var(--ink) 18px 36px); }
 
+    header { padding: 1.25rem 0; }
+    header .wrap { display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 1.5rem; color: var(--ink); text-decoration: none; }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 1.25rem; font-weight: 600; }
+    nav a:hover, nav a:focus-visible { color: var(--ink); }
+
+    .hero { background: var(--concrete); padding: 4rem 0 3.5rem; }
+    .hero .wrap { display: grid; grid-template-columns: auto 1fr; gap: 2rem; align-items: end; }
+    .big48 { font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: clamp(7rem, 22vw, 15rem); line-height: .8; color: var(--steel); }
+    .hero h1 { font-family: "Barlow Condensed", sans-serif; font-weight: 600; font-size: clamp(1.9rem, 4vw, 2.8rem); line-height: 1.1; max-width: 20ch; }
+    .hero p { color: var(--muted); margin: .75rem 0 1.5rem; max-width: 45ch; }
+    .btn { display: inline-block; background: var(--amber); color: #1F2328; font-weight: 600; padding: .8rem 1.4rem; border-radius: 4px; text-decoration: none; }
+    .btn:focus-visible, nav a:focus-visible { outline: 3px solid var(--steel); outline-offset: 3px; }
+
+    section { padding: 3.5rem 0; }
+    h2 { font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 2rem; margin-bottom: 1.5rem; }
+    .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 2rem; }
+    .services h3 { font-size: 1.15rem; border-top: 4px solid var(--amber); padding-top: .75rem; margin-bottom: .35rem; }
+    .services p { color: var(--muted); }
+
+    .contact { background: var(--concrete); }
+    .contact p { margin-bottom: .4rem; }
+    .contact a { color: var(--steel); font-weight: 600; }
+    footer { padding: 1.5rem 0; color: var(--muted); font-size: .9rem; }
+
+    @media (max-width: 640px) {
+      .hero .wrap { grid-template-columns: 1fr; gap: 1rem; }
+      nav a { margin-left: .9rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="hazard"></div>
+  <header>
+    <div class="wrap">
+      <a class="logo" href="#">48 Construction</a>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="wrap">
+        <div class="big48" aria-hidden="true">48</div>
+        <div>
+          <h1>Building, renovations and repairs done properly.</h1>
+          <p>[Replace with one line about the business, e.g. where you work and how long you've been building.]</p>
+          <a class="btn" href="#contact">Get a free quote</a>
+        </div>
+      </div>
+    </div>
+
+    <section id="services">
+      <div class="wrap">
+        <h2>What we do</h2>
+        <div class="services">
+          <div><h3>New builds</h3><p>[Short description of this service.]</p></div>
+          <div><h3>Renovations</h3><p>[Short description of this service.]</p></div>
+          <div><h3>Repairs and maintenance</h3><p>[Short description of this service.]</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="wrap">
+        <h2>Get a quote</h2>
+        <p>Phone: <a href="tel:+000000000">[phone number]</a></p>
+        <p>Email: <a href="mailto:info@48construction.shop">info@48construction.shop</a></p>
+        <p>Area: [towns or regions you cover]</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 48 Construction</div>
+  </footer>
+</body>
+</html>
