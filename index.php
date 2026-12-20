@@ -39,7 +39,7 @@ function e($s) { return htmlspecialchars($s, ENT_QUOTES, 'UTF-8'); }
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>48 Construction | Building Trust, One Project at a Time</title>
-<meta name="description" content="CIPC registered construction company serving all of Gauteng. Building, renovations, plumbing, electrical, roofing, paving and more. Free quotations.">
+<meta name="description" content="CIPC registered construction company available nationwide. Building, renovations, plumbing, electrical, roofing, paving and more. Call for a quotation.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -200,7 +200,7 @@ function e($s) { return htmlspecialchars($s, ENT_QUOTES, 'UTF-8'); }
   </div>
 
   <h1 class="tagline">Building Trust,<br><span>One Project at a Time</span></h1>
-  <div class="badge"><strong>CIPC Registered</strong> &middot; Reg No: K2026956174 &middot; Available throughout Gauteng</div>
+  <div class="badge"><strong>CIPC Registered</strong> &middot; Reg No: K2026956174 &middot; Available nationwide</div>
 
   <!-- SLIDESHOW: every image in the /slideshow folder is shown automatically -->
   <div class="slideshow" id="slideshow">
@@ -229,10 +229,10 @@ function e($s) { return htmlspecialchars($s, ENT_QUOTES, 'UTF-8'); }
 <section>
   <h2>Quality You Can Trust</h2>
   <p class="lead">Quality workmanship and honest service are the foundation of every successful project. From small repairs to complete construction projects, we deliver professional service, attention to detail and outstanding results.</p>
-  <div class="cta"><a class="btn" href="#contact">Get a Free Quotation</a></div>
+  <div class="cta"><a class="btn" href="#contact">Call for a Quotation</a></div>
 </section>
 
-<div class="banner">No Job Is Too Big or Too Small</div>
+<div class="banner">Excellence in Every Detail</div>
 
 <section id="services">
   <h2>Our Services</h2>
@@ -269,7 +269,7 @@ function e($s) { return htmlspecialchars($s, ENT_QUOTES, 'UTF-8'); }
 </section>
 
 <section id="contact">
-  <h2>Contact Us for a Free Quotation</h2>
+  <h2>Call for a Quotation</h2>
   <div class="contacts">
     <div class="contact-card">
       <div class="role">AJ (Primary)</div>
@@ -291,7 +291,7 @@ function e($s) { return htmlspecialchars($s, ENT_QUOTES, 'UTF-8'); }
 
 <footer>
   <strong>Outstanding value. Quality you can trust.</strong>
-  48 Construction &middot; CIPC Reg No: K2026956174 &middot; Serving all of Gauteng<br>
+  48 Construction &middot; CIPC Reg No: K2026956174 &middot; Available nationwide<br>
   &copy; <?= date('Y') ?> 48 Construction
 </footer>
 
