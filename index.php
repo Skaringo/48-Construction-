@@ -282,6 +282,11 @@ function e($s) { return htmlspecialchars($s, ENT_QUOTES, 'UTF-8'); }
       <div class="actions"><a class="btn" href="tel:+27789482758">Call</a><a class="btn wa" href="https://wa.me/27789482758">WhatsApp</a></div>
     </div>
     <div class="contact-card">
+      <div class="role">AMEN (Secondary)</div>
+      <a class="phone" href="tel:+27765456327">076 545 6327</a>
+      <div class="actions"><a class="btn" href="tel:+27765456327">Call</a><a class="btn wa" href="https://wa.me/27765456327">WhatsApp</a></div>
+    </div>
+    <div class="contact-card">
       <div class="role">Mabhudi (Third)</div>
       <a class="phone" href="tel:+27843308866">084 330 8866</a>
       <div class="actions"><a class="btn" href="tel:+27843308866">Call</a><a class="btn wa" href="https://wa.me/27843308866">WhatsApp</a></div>
