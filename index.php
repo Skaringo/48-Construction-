@@ -273,7 +273,7 @@ function e($s) { return htmlspecialchars($s, ENT_QUOTES, 'UTF-8'); }
   <div class="contacts">
     <div class="contact-card">
       <div class="role">AJ (Primary)</div>
-      <a class="phone" href="tel:+27693479061">069 347 2061</a>
+      <a class="phone" href="tel:+27693472061">069 347 2061</a>
       <div class="actions"><a class="btn" href="tel:+27693479061">Call</a><a class="btn wa" href="https://wa.me/27693479061">WhatsApp</a></div>
     </div>
     <div class="contact-card">
